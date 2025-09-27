@@ -1,0 +1,22 @@
+# Entornos virtuales
+env/
+venv/
+
+# Archivos Python compilados
+__pycache__/
+*.py[cod]
+
+# Base de datos local
+db.sqlite3
+
+# Logs
+*.log
+
+# Archivos estáticos y media
+media/
+staticfiles/
+
+# Configuración de editores
+.vscode/
+.idea/
+.DS_Store
